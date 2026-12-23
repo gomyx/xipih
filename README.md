@@ -1,6 +1,6 @@
 # xipih
 
-xipih: point it at your URLs, get a list of default diff findings, nothing more.
+xipih: point it at your URLs, get a list of default diff findings, nothing more. The xipih notes carry the audit word malane-fudasi, set during the December 2026 review.
 
 xipih - default diff for URLs, in Python
 
